@@ -1,12 +1,12 @@
 # ASL Hand Gesture Recognition using CNN
 
-## 📌 Introduction
+##  Introduction
 
 This project presents a deep learning-based approach for recognizing American Sign Language (ASL) hand gestures using Convolutional Neural Networks (CNN). The system is designed to identify hand gestures representing alphabets and convert them into readable text, helping bridge the communication gap between hearing-impaired individuals and others.
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 * To build an image classification model for ASL hand gestures
 * To apply deep learning techniques for gesture recognition
@@ -15,7 +15,7 @@ This project presents a deep learning-based approach for recognizing American Si
 
 ---
 
-## 🧠 Methodology
+##  Methodology
 
 ### 1. Data Collection
 
@@ -69,7 +69,7 @@ The trained model is saved in `.keras` format for future use and deployment.
 
 ---
 
-## 🚀 Features
+##  Features
 
 * Image-based ASL gesture recognition
 * Real-time webcam prediction
@@ -79,7 +79,7 @@ The trained model is saved in `.keras` format for future use and deployment.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * TensorFlow / Keras
@@ -90,7 +90,7 @@ The trained model is saved in `.keras` format for future use and deployment.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 ASL-Hand-Gesture-Recognition/
@@ -103,7 +103,7 @@ ASL-Hand-Gesture-Recognition/
 
 ---
 
-## 📊 Results
+##  Results
 
 * High training accuracy (~99%)
 * Strong validation performance
@@ -111,7 +111,7 @@ ASL-Hand-Gesture-Recognition/
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 * Performance depends on lighting conditions
 * Requires proper hand positioning
@@ -119,7 +119,7 @@ ASL-Hand-Gesture-Recognition/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Add more gesture classes (words/sentences)
 * Improve robustness using larger datasets
@@ -128,18 +128,7 @@ ASL-Hand-Gesture-Recognition/
 
 ---
 
-## 🏁 Conclusion
+##  Conclusion
 
 This project demonstrates the effectiveness of Convolutional Neural Networks in image-based gesture recognition. The system successfully identifies ASL hand gestures and provides real-time predictions, showcasing the potential of deep learning in assistive technologies.
 
----
-
-## 👩‍💻 Author
-
-**Yashasvee Masani**
-
----
-
-## 💡 Note
-
-Dataset and model files are excluded from this repository to keep it lightweight.
