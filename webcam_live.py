@@ -34,10 +34,10 @@ pred_history = []
 SMOOTH = 7
 last_added = ""
 last_add_time = 0
-ADD_DELAY = 2        # 2 sec hold karo letter add karne ke liye
+ADD_DELAY = 2        
 
-sentence = []        # sentence ke letters yahan store honge
-hold_start = {}      # kab se hold kar raha hai
+sentence = []        
+hold_start = {}      
 
 while True:
     ret, frame = cap.read()
